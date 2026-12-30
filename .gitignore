@@ -1,0 +1,9 @@
+# Secrets : ne JAMAIS les envoyer sur GitHub
+.env
+
+# Fichiers générés
+.venv/
+__pycache__/
+node_modules/
+*.zip
+.DS_Store
