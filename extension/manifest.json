@@ -1,0 +1,6 @@
+{
+"manifest_version": 3,
+"name": "PhishGuard",
+"version": "0.1.0",
+"action": { "default_popup": "popup/popup.html" }
+}
