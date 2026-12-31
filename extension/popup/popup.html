@@ -1,3 +1,21 @@
 <!doctype html>
-<meta charset="utf-8">
-<h1>Bonjour PhishGuard</h1>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+    <h1>PhishGuard</h1>
+    <section id="current">Aucune analyse pour cet onglet.</section>
+    <hr>
+    <label for="url">Analyser une adresse sans la visiter</label>
+    <input id="url" type="text" placeholder="https://exemple.com">
+    <button id="analyze">Analyser</button>
+    <section id="manual"></section>
+    <p><a href="#" id="settings">Réglages</a></p>
+    <script type="module" src="popup.js"></script>
+</body>
+
+</html>

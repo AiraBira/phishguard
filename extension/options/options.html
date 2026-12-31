@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8">
+    <title>Réglages PhishGuard</title>
+    <style>
+        body {
+            max-width: 520px;
+            margin: 30px auto;
+            font: 15px system-ui;
+        }
+
+        input[type=password],
+        textarea {
+            width: 100%;
+            margin: 6px 0 16px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Réglages</h1>
+    <p>Si la vérification Google est activée, l'adresse des pages visitées
+        (sans les paramètres) est envoyée à Google.</p>
+    <label for="apiKey">Clé API Safe Browsing (vide = désactivé)</label>
+    <input id="apiKey" type="password">
+    <p><label><input id="useBackend" type="checkbox">
+            Passer par mon backend local (envoie aussi l'adresse à Google)</label></p>
+    <label for="trusted">Domaines de confiance (un par ligne)</label>
+    <textarea id="trusted" rows="6"></textarea>
+    <button id="save">Enregistrer</button>
+    <span id="status"></span>
+    <script src="options.js"></script>
+</body>
+
+</html>
